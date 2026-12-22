@@ -24,5 +24,3 @@ Practical guides and billing comparisons for AI coding and builder tools.
 ---
 
 *Affiliate disclosure: Some links on this site may be affiliate links, meaning stacknotes may earn a commission at no extra cost to you.*
-
-Impact-Site-Verification: d902d862-e457-43e5-852f-a2c8b6904c16
